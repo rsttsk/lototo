@@ -302,6 +302,9 @@ footer { border-top: 1px solid var(--rule); }
   #order .order-grid, #order #price { margin-block: 0; }
   #order .order-grid { grid-area: 1 / 2 / span 2; margin-block-start: 12px; }
   #order #price { grid-area: 2 / 1; padding-block-start: 10px; }
+  #order #price { display: flex; flex-direction: column; }
+  #order #price > .actions { order: -1; }
+  #order #price > dl { margin: 18px 0 0; }
   #order .order-photo-note { margin-block-start: 32px; }
 }
 
